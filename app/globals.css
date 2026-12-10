@@ -1,0 +1,73 @@
+:root {
+  --brand: #b45309;
+  --cream: #fff7ed;
+  --ink: #3b2a1a;
+}
+
+/* TODO (Task 2a): style the body (font, size, colours) as described in the brief. */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  color: var(--ink);
+  background: var(--cream);
+}
+
+main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.nav {
+  display: flex;
+  gap: 16px;
+  padding: 12px 24px;
+  background: var(--brand);
+}
+
+.nav a {
+  color: white;
+  text-decoration: none;
+}
+
+.hero {
+  width: 100%;
+  height: auto;
+}
+
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* TODO (Task 2b): give .item its box (padding, border, margin) as described in the brief. */
+.item {
+  width: 240px;
+  background: white;
+  padding: 16px;
+  border: 2px solid var(--brand);
+  margin: 8px;
+  position: relative;
+}
+
+.item img {
+  width: 100%;
+  height: auto;
+}
+
+place the badge in the top right corner of the item
+.badge {
+  padding: 4px 8px;
+  background: var(--ink);
+  color: white;
+  font-size: 12px;
+  position: absolute;
+  top: 8px;
+  right: 8px;
+}
+
+.reviews {
+  margin-top: 24px;
+}
